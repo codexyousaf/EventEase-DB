@@ -29,3 +29,4 @@ LEFT JOIN dbo.Shift AS sh
        AND sh.Status <> 'Declined'
 GROUP BY h.HallID, h.HallName, sh.ShiftDate, h.MinStaff;
 GO
+
